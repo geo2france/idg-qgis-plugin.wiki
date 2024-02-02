@@ -10,5 +10,6 @@
 
 # Compte rendus de réunions
 
-[2022-11-17](https://github.com/geo2france/idg-qgis-plugin/wiki/Réunion-2022-11-17)
+[2022-11-17](https://github.com/geo2france/idg-qgis-plugin/wiki/Réunion-2022-11-17)<br>
+[2024-01-26](https://github.com/geo2france/idg-qgis-plugin/wiki/Réunion-2024‐01‐26)
 
