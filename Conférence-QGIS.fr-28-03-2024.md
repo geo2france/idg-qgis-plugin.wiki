@@ -1,0 +1,10 @@
+Petit retour rapide de la présentation de Jean-Baptiste Desbas et Benjamin Chartier lors de la journée QGIS.fr du 28/03/2024 à Grenoble.
+
+Nous avons pu à la fois rappeler le rôle des plateformes de données géographiques et présenter plusieurs points marquants du plugin : la facilité d'utilisation, son coté fédérateur, son intégration plus poussée dans QGIS...
+
+Nous avons eu un super accueil de la part de l'auditoire.
+
+Quelques remarques intéressantes pendant la phase de questions/réponses :
+- Il y a des attentes des utilisateurs pour une recherche intégrée. Ce point est délicat car depuis que nous utilisons l'explorateur de QGIS (en lieu et place du panneau latéral) nous n'avons pas trouvé de moyen d'intégrer une recherche. Nicolas Rochard en a donc profité pour indiquer que nous aimerions bien que des contributions au cœur de QGIS ajoutent des fonctionnalités que l'on pourrait réexploiter pour permettre la réalisation de recherches dans l'explorateur QGIS.
+- Il nous a été remonté aussi que le plugin est peut-être trop estampillé plugin institutionnel (on va dire qu'on ressent la présence de contributeurs OSM qui aiment bien qu'un projet puisse être alimenté par des individus - genre ni dieu ni maître). Maintenant, ce sont les IDG qui portent, financent et développent ce plugin, nous n'avons peut-être pas intérêt à effacer cet état de fait. Nous aurions sans doute intérêt à être fier de cela, à l'assumer et à continuer de promouvoir les plateformes de données de cette manière.
+- Autre question un peu liée : "Est-ce qu'une gouvernance a été mise en place et quelle est-elle ?". Nous avons répondu qu'il n'y a rien de formel mais qu'on incite les plateformes utilisatrices à contribuer aux réflexions et aux décisions. L'ensemble des plateformes utilisatrices et contributrices sont conviées à participer aux échanges via la messagerie instantanée (Element/Matrix) ou lors de réunions en visio. Les prises de décision sont faites de manière collégiale.
