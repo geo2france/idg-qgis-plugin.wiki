@@ -5,7 +5,7 @@
 * Région Bretagne / GéoBretagne
 * OPenIG (Occitanie)
 * CNRS
-* Benjamin Chartier
+* Benjamin Chartier (Optéos)
 
 
 # Compte rendus de réunions
